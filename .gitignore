@@ -1,35 +1,152 @@
-# Gradle files
-.gradle/
-build/
-.kotlin/
+!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>خطوبة نادية وعلي</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;padding:22px 12px;background:#211311;color:#fff0dc;font-family:Cairo,sans-serif;text-align:center}
+.card{max-width:540px;margin:auto;padding:34px 22px;background:radial-gradient(ellipse at top,#70483e,#3b2521 58%,#261714);border:2px solid #d2b078;outline:1px solid #8c6947;outline-offset:-9px;border-radius:22px;box-shadow:0 15px 55px #0008;position:relative;overflow:hidden}
+.bismillah,.arabic{font-family:Amiri,serif}
+.bismillah{font-size:25px;color:#f0d4a4}
+.ornament{color:#e4c18a;font-size:25px;letter-spacing:8px;margin:14px}
+h1{font:700 43px Amiri,serif;color:#f1d09a;margin:10px}
+.intro{line-height:2.2;font-size:16px;margin:15px 0}
+.photo{width:245px;height:245px;margin:22px auto;border:5px double #e1c18c;border-radius:50%;padding:7px;box-shadow:0 0 28px #dfb87a66;background:#68483b}
+.photo img{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block}
+.names{font:700 48px Amiri,serif;color:#f5d7a6;margin:12px}
+.names span{color:#d7a28d}
+.subtitle{font-size:17px}
+.details{margin:24px 0;padding:18px 5px;border-block:1px solid #c9a66b;line-height:2.5;font-size:17px}
+h2{font:700 29px Amiri,serif;color:#f1d09a}
+.countdown{display:flex;justify-content:center;gap:8px;margin:18px 0;direction:rtl;flex-wrap:wrap}
+.time{background:#68443a;border:1px solid #d6b477;border-radius:12px;padding:10px 8px;min-width:68px}
+.time strong{display:block;font-size:23px;color:#ffe0ad}
+.time small{font-size:11px}
+button,.link{display:inline-block;background:linear-gradient(135deg,#f0d8a8,#b48654);color:#38231e;border:0;border-radius:30px;padding:11px 20px;margin:7px;font:700 14px Cairo,sans-serif;text-decoration:none;cursor:pointer}
+.wishes{margin-top:28px;padding:18px 12px;background:#2c1b18aa;border:1px solid #a98256;border-radius:15px}
+input,textarea{display:block;width:100%;padding:12px;margin:9px 0;border:1px solid #c9a66b;border-radius:10px;background:#fff2df;color:#321f1b;font:14px Cairo,sans-serif}
+textarea{min-height:85px;resize:vertical}
+.wish{background:#604035;border:1px solid #a98256;border-radius:10px;padding:12px;margin:10px 0;text-align:right;overflow-wrap:anywhere}
+.wish b{color:#f5d7a6}
+footer{margin-top:24px;color:#edcf9e;line-height:2}
+#opening{position:fixed;inset:0;z-index:5;background:linear-gradient(145deg,#211311,#68443a,#211311);display:flex;align-items:center;justify-content:center;flex-direction:column;padding:25px;transition:opacity .8s}
+#opening.hide{opacity:0;pointer-events:none}
+.envelope{font-size:85px;margin:15px;animation:pulse 1.5s infinite}
+@keyframes pulse{50%{transform:scale(1.1)}}
+.petal{position:fixed;top:-30px;z-index:4;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(500deg);opacity:0}}
+@media(max-width:380px){h1{font-size:35px}.photo{width:210px;height:210px}.names{font-size:40px}.card{padding:28px 15px}}
+</style>
+</head>
+<body>
+<div id="opening">
+  <div class="bismillah">بسم الله الرحمن الرحيم</div>
+  <div class="envelope">💌</div>
+  <h2>دعوة خطوبة نادية وعلي</h2>
+  <button onclick="openInvitation()">افتح الدعوة ❤️</button>
+</div>
 
-# Local configuration file (sdk path, etc)
-local.properties
+<main class="card">
+  <div class="bismillah">بسم الله الرحمن الرحيم</div>
+  <div class="ornament">❀ ✦ ❀</div>
+  <h1>دعوة خطوبة</h1>
+  <p class="intro">بكل الحب والسرور<br>نتشرف بدعوتكم لمشاركتنا فرحة العمر<br>بمناسبة خطوبتنا<br>يسعدنا حضوركم لتكتمل بهجة ليلتنا</p>
 
-# Log/OS Files
-*.log
+  <div class="photo">
+    <img src="couple.jpg" alt="صورة نادية وعلي" onerror="this.style.display='none';this.parentElement.innerHTML='🌹<br><small>ضعي صورة العروسين باسم couple.jpg</small>'">
+  </div>
 
-# Android Studio generated files and folders
-captures/
-.externalNativeBuild/
-.cxx/
-*.aab
-*.apk
-output-metadata.json
+  <div class="names">نادية <span>&</span> علي</div>
+  <div class="ornament">❀ ✦ ❀</div>
+  <p class="subtitle">فرحتنا تكتمل بكم ❤️</p>
 
-# IntelliJ
-*.iml
-.idea/
-misc.xml
-deploymentTargetDropDown.xml
-render.experimental.xml
+  <section class="details">
+    📅 الجمعة 9 يناير 2027<br>
+    🕗 الساعة 8 مساءً<br>
+    📍 القاعة الملكية – الورديان – الإسكندرية
+  </section>
 
-# Keystore files
-*.jks
-*.keystore
+  <h2>باقي على أجمل ليلة</h2>
+  <div class="countdown" id="countdown">
+    <div class="time"><strong id="days">0</strong><small>يوم</small></div>
+    <div class="time"><strong id="hours">0</strong><small>ساعة</small></div>
+    <div class="time"><strong id="minutes">0</strong><small>دقيقة</small></div>
+    <div class="time"><strong id="seconds">0</strong><small>ثانية</small></div>
+  </div>
 
-# Google Services (e.g. APIs or Firebase)
-google-services.json
+  <a class="link" href="https://www.google.com/maps/search/?api=1&query=القاعة+الملكية+الورديان+الإسكندرية" target="_blank" rel="noopener">📍 افتح موقع القاعة</a>
+  <br>
+  <audio id="music" src="song.mp3" preload="none"></audio>
+  <button onclick="toggleMusic()">🎵 تشغيل / إيقاف الأغنية</button>
 
-# Android Profiling
-*.hprof
+  <section class="wishes">
+    <h2>سيبوا للعروسين أجمل تهنئة 💌</h2>
+    <p>اكتبوا اسمكم وكلمة حلوة لنادية وعلي</p>
+    <input id="guestName" maxlength="40" placeholder="اسمك">
+    <textarea id="guestMessage" maxlength="300" placeholder="اكتب تهنئتك الجميلة"></textarea>
+    <button onclick="addWish()">إرسال التهنئة ❤️</button>
+    <div id="wishList"></div>
+    <small>ملاحظة: التهاني هنا تُحفظ على نفس الجهاز والمتصفح فقط. ليراها جميع الضيوف نحتاج ربط قاعدة بيانات.</small>
+  </section>
+
+  <footer>وجودكم هو أجمل هدية<br>وبكم تكتمل فرحتنا ❤️<br><span class="ornament">❀ ✦ ❀</span></footer>
+</main>
+
+<script>
+function openInvitation(){
+  document.getElementById('opening').classList.add('hide');
+}
+const target = new Date('2027-01-09T20:00:00+02:00').getTime();
+function updateCountdown(){
+  const diff = target - Date.now();
+  if(diff <= 0){
+    document.getElementById('countdown').textContent = 'أجمل ليلة بدأت ❤️';
+    return;
+  }
+  document.getElementById('days').textContent = Math.floor(diff/86400000);
+  document.getElementById('hours').textContent = Math.floor(diff%86400000/3600000);
+  document.getElementById('minutes').textContent = Math.floor(diff%3600000/60000);
+  document.getElementById('seconds').textContent = Math.floor(diff%60000/1000);
+}
+updateCountdown();
+setInterval(updateCountdown,1000);
+
+function toggleMusic(){
+  const audio = document.getElementById('music');
+  if(audio.paused){
+    audio.play().catch(()=>alert('ارفعي ملف الأغنية باسم song.mp3 في نفس مجلد الدعوة.'));
+  }else audio.pause();
+}
+function addWish(){
+  const name = document.getElementById('guestName').value.trim();
+  const message = document.getElementById('guestMessage').value.trim();
+  if(!name || !message){alert('اكتبي اسمك والتهنئة الأول ❤️');return;}
+  const item = document.createElement('div');
+  item.className = 'wish';
+  const who = document.createElement('b');
+  who.textContent = name;
+  const words = document.createElement('p');
+  words.textContent = message;
+  item.append(who,words);
+  document.getElementById('wishList').prepend(item);
+  document.getElementById('guestName').value = '';
+  document.getElementById('guestMessage').value = '';
+}
+function makePetal(){
+  const p=document.createElement('span');
+  p.className='petal';
+  p.textContent=['🌸','🌹','✿'][Math.floor(Math.random()*3)];
+  p.style.left=Math.random()*100+'vw';
+  p.style.animationDuration=(6+Math.random()*5)+'s';
+  p.style.fontSize=(14+Math.random()*13)+'px';
+  document.body.appendChild(p);
+  setTimeout(()=>p.remove(),11000);
+}
+setInterval(makePetal,900);
+</script>
+</body>
+</html>
